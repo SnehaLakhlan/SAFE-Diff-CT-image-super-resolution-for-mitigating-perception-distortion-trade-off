@@ -12,7 +12,7 @@ Official PyTorch implementation of **SAFE-Diff**, a two-stage deep learning pipe
 ### Setup
 
 **Clone the repository**
-git clone [https://github.com/nature0012300/SAFE-Diff.git]
+git clone [https://github.com/nature0012300/SAFE-Diff.git](https://github.com/SnehaLakhlan/SAFE-Diff-CT-image-super-resolution-for-mitigating-perception-distortion-trade-off/blob/main/README.md)]
 
 **Install core dependencies**
 pip install torch torchvision torchaudio numpy pandas pillow scikit-image matplotlib lpips pytorch-fid pywt tqdm
